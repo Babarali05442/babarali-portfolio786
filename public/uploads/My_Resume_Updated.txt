@@ -1,0 +1,56 @@
+RESUME CHANGES REQUESTED:
+
+Original PDF Resume: "My Resume (2).pdf"
+
+CHANGES TO MAKE:
+1. Replace "PHP" with "DEVOPS" in the skills section
+2. Update the title under "Babar Ali" from just "Web Developer" to "Web Developer & DevOps Engineer"
+
+KEYWORDS CURRENTLY IN RESUME:
+- HTML
+- CSS
+- PHP (TO BE REPLACED WITH DEVOPS)
+- Python
+- SQL (XAMPP)
+- React
+- Gen_Ai
+- PROMPT_WRITING
+- URDU
+- ENGLISH
+- PUNJABI
+
+UPDATED KEYWORDS SHOULD BE:
+- HTML
+- CSS
+- DEVOPS (REPLACED FROM PHP)
+- Python
+- SQL (XAMPP)
+- React
+- Gen_Ai
+- PROMPT_WRITING
+- URDU
+- ENGLISH
+- PUNJABI
+
+NOTE: The current PDF file is in binary format. To make these changes:
+
+OPTION 1: Use a PDF editor like:
+- Adobe Acrobat
+- PDFtk
+- LibreOffice Draw
+- Online tools like ilovepdf.com or smallpdf.com
+
+OPTION 2: Recreate the resume in a modern format like:
+- Google Docs (then export to PDF)
+- Canva
+- Word/Office
+
+The PDF structure shows your resume contains:
+- Title: "Resume of Babar Ali"
+- Current Skills: HTML, CSS, PHP, Python, SQL, React, Gen_Ai, Prompt Writing
+- Languages: Urdu, English, Punjabi
+
+Next Steps: Please use a PDF editor to:
+1. Find "PHP" → Replace with "DEVOPS"
+2. Find "Web Developer" → Replace with "Web Developer & DevOps Engineer"
+3. Save as a new file in the same location
